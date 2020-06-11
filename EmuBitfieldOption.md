@@ -6,6 +6,8 @@ This class represents a specific bit in a bitfield (or an action which may be ap
 
 ## Constructor 
 
+*Inheritance: [EmuCore](https://github.com/DragoniteSpam/Emu/wiki/EmuCore) / [EmuCallback](https://github.com/DragoniteSpam/Emu/wiki/EmuCallback)*
+
     EmuBitfieldOption(text, value, callback, eval)
 
 | Parameter      | Type           | Description |
