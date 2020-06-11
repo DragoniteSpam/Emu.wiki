@@ -2,6 +2,8 @@
 
 A bitfield is a series of on / off switches, each of which affect a different bit in an integer value. These are commonly used to visually represent a flag such as a collision mask, although in many cases a series of checkboxes would work just as well.
 
+*Note: I recommend having a strong understanding of binary numbers and [bit fields](https://en.wikipedia.org/wiki/Bit_field) ("flags") before manually creating and manipulating Emu's bitfield-related elements.*
+
 ## Constructor 
 
 *Inheritance: [EmuCore](https://github.com/DragoniteSpam/Emu/wiki/EmuCore) / [EmuCallback](https://github.com/DragoniteSpam/Emu/wiki/EmuCallback)*
