@@ -1,5 +1,3 @@
-# EmuTab
-
 A tab which can be added to an EmuTabGroup. Tabs act as containers for other UI elements, with exactly one tab open at any given time.
 
 ## Constructor 
@@ -12,7 +10,7 @@ A tab which can be added to an EmuTabGroup. Tabs act as containers for other UI 
 | :-             | :-             | :- |
 | name           | string         | The text displayed on the tab |
 
-## Methods
+## Relevant Methods
 
 ### EmuTabGroup::IsActiveTab()
 
