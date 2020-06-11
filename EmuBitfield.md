@@ -4,6 +4,8 @@ A bitfield is a series of on / off switches, each of which affect a different bi
 
 ## Constructor 
 
+*Inheritance: [EmuCore](https://github.com/DragoniteSpam/Emu/wiki/EmuCore) / [EmuCallback](https://github.com/DragoniteSpam/Emu/wiki/EmuCallback)*
+
     EmuBitfield(x, y, width, height, value, callback)
 
 | Parameter      | Type           | Description |
@@ -75,7 +77,3 @@ container.AddContent(bitfield);
 ```
 
 This will create an EmuBitfield element and adds it to a previously defined container.
-
-## Derived classes
-
-EmuCore is also the base class that all other Emu elements derive from.
