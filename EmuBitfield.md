@@ -1,5 +1,3 @@
-# EmuBitfield
-
 A bitfield is a series of on / off switches, each of which affect a different bit in an integer value. These are commonly used to visually represent a flag such as a collision mask, although in many cases a series of checkboxes would work just as well.
 
 *Note: I recommend having a strong understanding of binary numbers and [bit fields](https://en.wikipedia.org/wiki/Bit_field) ("flags") before manually creating and manipulating Emu's bitfield-related elements.*
@@ -19,7 +17,7 @@ A bitfield is a series of on / off switches, each of which affect a different bi
 | value          | real           | The initial value of the bitfield |
 | callback       | function       | The callback that will be invoked when the value of the bitfield is changed |
 
-## Methods
+## Relevant Methods
 
 ### EmuBitfield::SetOrientation(orientation)
 
