@@ -1,5 +1,3 @@
-# EmuBitfieldOption
-
 This class represents a specific bit in a bitfield (or an action which may be applied to multiple bits). Most of the time these will be automatically taken care of by the bitfield they belong to, although in some situations you may want to take control.
 
 *Note: I recommend having a strong understanding of binary numbers and [bit fields](https://en.wikipedia.org/wiki/Bit_field) ("flags") before manually creating and manipulating Emu's bitfield-related elements.*
