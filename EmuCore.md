@@ -33,7 +33,7 @@ Use this to add sub-elements to the container. This may be a single element, or 
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
-| elements       | EmuCore        | The element(s) you wish to remove from the container. |
+| elements       | EmuCore        | The element(s) you wish to remove from the container |
 
 Use this to remove sub-elements from the container. This may be a single element, or an array of elements. If you give it an array, all of the elements will be removed.
 
