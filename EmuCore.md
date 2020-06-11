@@ -1,5 +1,3 @@
-# EmuCore
-
 Emu uses a "container" system, which lets you add elements to a container and recursively update and draw all of its contents. EmuCore is the main container object which you will want to add contents to.
 
 Note that all container contents will be drawn **relative to their containers.**
@@ -15,7 +13,7 @@ Note that all container contents will be drawn **relative to their containers.**
 | w              | real           | The width of the container |
 | h              | real           | The height of the container |
 
-## Methods
+## Relevant Methods
 
 ### EmuCore::AddContent(elements)
 
