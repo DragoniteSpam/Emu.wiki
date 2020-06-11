@@ -32,6 +32,8 @@ When creating a tab group, you specify the number of rows of tabs (`1` is fine, 
 
 Use this to add tabs to the tab group. This may be a single tab, or an array of tabs. If you give it an array, all of the elements will be added.
 
+By default, the first tab added will be activated.
+
 ### EmuTabGroup::RequestActivateTab(tab)
 
 *Returns: N/A*
