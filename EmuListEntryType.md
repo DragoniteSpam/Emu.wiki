@@ -1,6 +1,6 @@
 This is an enum representing the possible data types which may be entries in a list.
 ```gml
-enum EmuListEntries {
+enum EmuListEntryType {
     STRINGS     = 0,
     STRUCTS     = 1,
     SCRIPTS     = 2,
