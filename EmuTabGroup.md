@@ -1,5 +1,3 @@
-# EmuTabGroup
-
 You can create tabbed groups of UI elements with an EmuTabGroup. [Tabs](https://github.com/DragoniteSpam/Emu/wiki/EmuTab) act as containers for other UI elements, with exactly one tab open at any given time.
 
 ## Constructor 
@@ -19,7 +17,7 @@ You can create tabbed groups of UI elements with an EmuTabGroup. [Tabs](https://
 
 When creating a tab group, you specify the number of rows of tabs (`1` is fine, but you can have as many as you want) and the height of each tab row. Tabs in a row expand to fill their horizontal space, and they each have the same vertical height.
 
-## Methods
+## Relevant Methods
 
 ### EmuTabGroup::AddTabs(row, tabs)
 
