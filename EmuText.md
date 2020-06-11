@@ -1,5 +1,3 @@
-# EmuText
-
 This class represents a basic text label.
 
 ## Constructor 
