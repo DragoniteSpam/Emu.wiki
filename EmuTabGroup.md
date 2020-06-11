@@ -1,6 +1,6 @@
 # EmuTabGroup
 
-You can create tabbed groups of UI elements with an EmuTabGroup. Tabs act as containers for other UI elements, with exactly one tab open at any given time.
+You can create tabbed groups of UI elements with an EmuTabGroup. [Tabs](https://github.com/DragoniteSpam/Emu/wiki/EmuTab) act as containers for other UI elements, with exactly one tab open at any given time.
 
 ## Constructor 
 
