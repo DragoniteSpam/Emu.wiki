@@ -19,9 +19,9 @@ Render surfaces are specialized Emu UI elements which can be used to draw any ki
 
 EmuRenderSurfaces take several callbacks (although they do not inherit from [EmuCallback](https://github.com/DragoniteSpam/Emu/wiki/EmuCallback)).
 
-`render` is used as the Draw event. This is where content is drawn to the surface. Note that the framework takes care of surface targets for you but the surface is not cleared automatically, so you may wish to use [draw_clear](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/draw_clear.html) or [draw_clear_alpha](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/draw_clear_alpha.html) unless you want the content from the previous frame to remain.
+`render` is used as the Draw event. This is where content is drawn to the surface. Note that the framework takes care of surface targets for you but the surface is not cleared automatically, so you may wish to use [draw_clear](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/draw_clear.html) or [draw_clear_alpha](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/draw_clear_alpha.html) unless you want the content from the previous frame to remain. They are not required, but the `render` callback can the x and y position of the cursor `relative to the render surface` as parameters.
 
-`step` is the Step event. It is called before the draw target is set to the render surface, and may be useful for separating input and game logic from the rendering code.
+`step` is the Step event. It is called before the draw target is set to the render surface, and may be useful for separating input and game logic from the rendering code. They are not required, but the `step` callback can the x and y position of the cursor `relative to the render surface` as parameters.
 
 `create` is invoked when the render surface is created. This is where one would create game objects, data structures, load data from a file, etc. if needed.
 
