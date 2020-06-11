@@ -1,0 +1,13 @@
+This is an enum representing the possible data types which may be entries in a list.
+```gml
+enum EmuListEntries {
+    STRINGS     = 0,
+    STRUCTS     = 1,
+    SCRIPTS     = 2,
+};
+```
+A list of string entries will draw each string.
+
+A list of struct entries will draw the `name` variable of each struct (or GameMaker instance) in the list.
+
+A list of script entries will evaluate the script and draw the returned value. The script receives the current index of the list as a parameter.
