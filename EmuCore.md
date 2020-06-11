@@ -6,7 +6,7 @@ Note that all container contents will be drawn **relative to their containers.**
 
 ## Constructor 
 
-    EmuCore(x, y, width, height)
+### EmuCore(x, y, width, height)
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -17,7 +17,7 @@ Note that all container contents will be drawn **relative to their containers.**
 
 ## Methods
 
-    EmuCore::AddContent(elements)
+### EmuCore::AddContent(elements)
 
 *Returns: N/A*
 
@@ -27,7 +27,7 @@ Note that all container contents will be drawn **relative to their containers.**
 
 Use this to add sub-elements to the container.
 
-    EmuCore::RemoveContent(elements)
+### EmuCore::RemoveContent(elements)
 
 *Returns: N/A*
 
@@ -37,37 +37,37 @@ Use this to add sub-elements to the container.
 
 Use this to remove sub-elements from the container.
 
-    EmuCore::GetHeight()
+### EmuCore::GetHeight()
 
 *Returns: real*
 
 Use this to retrieve the height of the container.
 
-    EmuCore::Render(base_x, base_y)
+### EmuCore::Render(base_x, base_y)
 
 *Returns: N/A*
 
 Use this to draw the container and all of its contents. All contents will be drawn relative to their container.
 
-    EmuCore::Destroy()
+### EmuCore::Destroy()
 
 *Returns: N/A*
 
 The garbage collector will automatically remove some types of data, but not others. Use this to explicitly destroy the container and its contents. **The struct will continue to exist until all references to it are lost and it is removed by the garbage collector; only call this method when you know you are finished with it.**
 
-    EmuCore::SetTooltip()
+### EmuCore::SetTooltip()
 
 *Returns: N/A*
 
 Use this to indicate that this element's tooltip text should be shown (if it has any). Tooltips will be shown if the mouse cursor is within the element's bounding box.
 
-    EmuCore::Activate()
+### EmuCore::Activate()
 
 *Returns: N/A*
 
 Use this to activate the UI element (e.g. enable typing in a text input field).
 
-    EmuCore::GetInteractive()
+### EmuCore::GetInteractive()
 
 *Returns: boolean*
 
