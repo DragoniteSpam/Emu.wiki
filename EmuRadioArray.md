@@ -15,7 +15,7 @@ A radio array is a collection of options, of which only one may be selected at a
 | value          | real           | The initial value of the radio array |
 | callback       | function       | The callback that will be invoked when the value of the radio array is changed |
 
-## Methods
+## Relevant Methods
 
 ### EmuRadioArray::AddOptions(elements)
 
