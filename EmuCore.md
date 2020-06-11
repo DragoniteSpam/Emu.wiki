@@ -53,7 +53,7 @@ Use this to draw the container and all of its contents. All contents will be dra
 
 *Returns: N/A*
 
-Use this to destroy the container and its contents. **The struct will continue to exist until all references to it are lost and it is removed by the garbage collector; only call this method when you know you are finished with it.**
+The garbage collector will automatically remove some types of data, but not others. Use this to explicitly destroy the container and its contents. **The struct will continue to exist until all references to it are lost and it is removed by the garbage collector; only call this method when you know you are finished with it.**
 
     EmuCore::SetTooltip()
 
