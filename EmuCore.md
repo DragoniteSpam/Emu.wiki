@@ -23,9 +23,9 @@ Note that all container contents will be drawn **relative to their containers.**
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
-| elements       | EmuCore        | The element(s) you wish to add to the container. This may be a single element, or an array of elements. If you give it an array, all of the elements will be added. |
+| elements       | EmuCore        | The element(s) you wish to add to the container |
 
-Use this to add sub-elements to the container.
+Use this to add sub-elements to the container. This may be a single element, or an array of elements. If you give it an array, all of the elements will be added.
 
 ### EmuCore::RemoveContent(elements)
 
@@ -33,9 +33,9 @@ Use this to add sub-elements to the container.
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
-| elements       | EmuCore        | The element(s) you wish to remove from the container. This may be a single element, or an array of elements. If you give it an array, all of the elements will be removed. |
+| elements       | EmuCore        | The element(s) you wish to remove from the container. |
 
-Use this to remove sub-elements from the container.
+Use this to remove sub-elements from the container. This may be a single element, or an array of elements. If you give it an array, all of the elements will be removed.
 
 ### EmuCore::GetHeight()
 
