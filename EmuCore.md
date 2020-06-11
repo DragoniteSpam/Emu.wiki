@@ -47,7 +47,7 @@ Use this to retrieve the height of the container.
 
 *Returns: N/A*
 
-Use this to draw the container and all of its contents.
+Use this to draw the container and all of its contents. All contents will be drawn relative to their container.
 
     EmuCore::Destroy()
 
