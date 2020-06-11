@@ -30,7 +30,7 @@ When creating a tab group, you specify the number of rows of tabs (`1` is fine, 
 | row            | real           | The index of the row to add the tab(s) to |
 | tab            | [EmuTab](https://github.com/DragoniteSpam/Emu/wiki/EmuTab) | The tab(s) you wish to add to the row |
 
-Use this to add tabs to the tab group. This may be a single tab, or an array of tabs. If you give it an array, all of the elements will be added.
+Use this to add tabs to the tab group. This may be a single tab, or an array of tabs. If you give it an array, all of the elements will be added. Tab rows are zero-indexed.
 
 By default, the first tab added will be activated.
 
