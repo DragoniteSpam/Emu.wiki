@@ -1,6 +1,4 @@
-# EmuBitfieldOrientations
-
-Enum representing the possible orientations of an EmuBitfield element. As you can imagine, there are only two of them.
+This is an enum representing the possible orientations of an EmuBitfield element. As you can imagine, there only two of them are useful on a 2D screen.
 
 ```gml
 enum EmuBitfieldOrientations {
