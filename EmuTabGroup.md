@@ -10,10 +10,10 @@ You can create tabbed groups of UI elements with an EmuTabGroup. [Tabs](https://
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
-| x              | real           | The `x` coordinate where the bitfield will be created |
-| y              | real           | The `y` coordinate where the bitfield will be created |
-| w              | real           | The width of the bitfield |
-| h              | real           | The height of the bitfield |
+| x              | real           | The `x` coordinate where the tab group will be created |
+| y              | real           | The `y` coordinate where the tab group will be created |
+| w              | real           | The width of the tab group |
+| h              | real           | The height of the tab group |
 | rows           | real           | The number of rows of tabs in the tab group |
 | row_height     | real           | The height of each tab row; each tab row will be the same height |
 
