@@ -1,5 +1,3 @@
-# EmuRenderSurface
-
 Render surfaces are specialized Emu UI elements which can be used to draw any kind of visual content in a self-contained space in the UI. This may be used to quickly create custom UI elements, or serve as a "window" into the game through the UI.
 
 ## Constructor 
@@ -31,7 +29,7 @@ EmuRenderSurfaces take several callbacks (although they do not inherit from [Emu
 
 **Remember that code running in a callback (ie, its scope) belongs to the Emu element.**
 
-## Methods
+## Relevant Methods
 
 ### EmuRenderSurface::GetSurface()
 
