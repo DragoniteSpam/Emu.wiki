@@ -1,0 +1,105 @@
+# EmuCore
+
+Emu uses a "container" system, which lets you add elements to a container and recursively update and draw all of its contents. EmuCore is the main container object which you will want to add contents to.
+
+Note that all container contents will be drawn **relative to their containers.**
+
+## Constructor 
+
+    EmuCore(x, y, width, height)
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| x              | real           | The `x` coordinate where the container will be created |
+| y              | real           | The `y` coordinate where the container will be created |
+| w              | real           | The width of the container |
+| h              | real           | The height of the container |
+
+## Methods
+
+    EmuCore::AddContent(elements)
+
+*Returns: N/A*
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| elements       | EmuCore        | The element(s) you wish to add to the container. This may be a single element, or an array of elements. If you give it an array, all of the elements will be added. |
+
+Use this to add sub-elements to the container.
+
+    EmuCore::RemoveContent(elements)
+
+*Returns: N/A*
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| elements       | EmuCore        | The element(s) you wish to remove from the container. This may be a single element, or an array of elements. If you give it an array, all of the elements will be removed. |
+
+Use this to remove sub-elements from the container.
+
+    EmuCore::GetHeight()
+
+*Returns: real*
+
+Use this to retrieve the height of the container.
+
+    EmuCore::Render(base_x, base_y)
+
+*Returns: N/A*
+
+Use this to draw the container and all of its contents.
+
+    EmuCore::Destroy()
+
+*Returns: N/A*
+
+Use this to destroy the container and its contents. **The struct will continue to exist until all references to it are lost and it is removed by the garbage collector; only call this method when you know you are finished with it.**
+
+    EmuCore::SetTooltip()
+
+*Returns: N/A*
+
+Use this to indicate that this element's tooltip text should be shown (if it has any). Tooltips will be shown if the mouse cursor is within the element's bounding box.
+
+    EmuCore::Activate()
+
+*Returns: N/A*
+
+Use this to activate the UI element (e.g. enable typing in a text input field).
+
+    EmuCore::GetInteractive()
+
+*Returns: boolean*
+
+Use this to check if the element is currently interactive. Elements will not be interactive if they have been explicitly disabled, or if there is another element (e.g. a dialog window) blocking them.
+
+## Example
+
+```gml
+container = new EmuCore(32, 32, 640, 640);
+container.AddContent(new EmuText(32, 32, 256, 32, "Text label"));
+container.AddContent(new EmuButton(32, 64, 256, 32, "Top Button", emu_null));
+container.AddContent(new EmuButton(32, 96, 256, 32, "Bottom Button", emu_null));
+```
+
+This will create an EmuCore container and populate it with a text label and two buttons.
+
+```gml
+container.Render(0, 0);
+```
+
+If you really like JavaScript, you may add elements to the container like this instead:
+
+```gml
+container.AddContent([
+    new EmuText(32, 32, 256, 32, "Text label"),
+    new EmuButton(32, 64, 256, 32, "Top Button", emu_null),
+    new EmuButton(32, 96, 256, 32, "Bottom Button", emu_null)
+]);
+```
+
+This will draw the previously created container and all of its elements.
+
+## Derived classes
+
+EmuCore is also the base class that all other Emu elements derive from.
