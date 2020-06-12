@@ -1,6 +1,6 @@
 This is an enum representing the possible data types which may be accepted by an [EmuInput](https://github.com/DragoniteSpam/Emu/wiki/EmuInput) box.
 ```gml
-enum EmuInputTypes {
+enum E_InputTypes {
     STRING      = 0,
     INT         = 1,
     REAL        = 2,
