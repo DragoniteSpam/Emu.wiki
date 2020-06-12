@@ -4,7 +4,7 @@ A class representing a checkbox which stores a true / false value.
 
 *Inheritance: [EmuCore](https://github.com/DragoniteSpam/Emu/wiki/EmuCore) / [EmuCallback](https://github.com/DragoniteSpam/Emu/wiki/EmuCallback)*
 
-    EmuCheckbox(name)
+    EmuCheckbox(x, y, w, h, text, value, callback)
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
