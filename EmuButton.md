@@ -4,7 +4,7 @@ A class representing a button which performs an action when clicked.
 
 *Inheritance: [EmuCore](https://github.com/DragoniteSpam/Emu/wiki/EmuCore) / [EmuCallback](https://github.com/DragoniteSpam/Emu/wiki/EmuCallback)*
 
-    EmuButton(name)
+    EmuButton(x, y, w, h, text, callback)
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
@@ -30,4 +30,4 @@ This will create an EmuButton which spawns a pop-up dialog when clicked. The but
 
 ## See Also
 
- - [EmuButtonImage](https://github.com/DragoniteSpam/Emu/wiki/EmuButton), which has the same functionality but shows an image instead of text
+ - [EmuButtonImage](https://github.com/DragoniteSpam/Emu/wiki/EmuButtonImage), which has the same functionality but shows an image instead of text
