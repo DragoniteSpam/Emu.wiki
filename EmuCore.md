@@ -55,11 +55,17 @@ Use this to draw the container and all of its contents. All contents will be dra
 
 The garbage collector will automatically remove some types of data, but not others. Use this to explicitly destroy the container and its contents. **The struct will continue to exist until all references to it are lost and it is removed by the garbage collector; only call this method when you know you are finished with it.**
 
-### EmuCore::SetTooltip()
+### EmuCore::SetInteractive(interactive)
 
 *Returns: N/A*
 
-Use this to indicate that this element's tooltip text should be shown (if it has any). Tooltips will be shown if the mouse cursor is within the element's bounding box.
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| interactive    | boolean        | Whether or not the element is interactive |
+
+Setting an element's interactivity to false will prevent it from responding to input, but will allow it to remain visible. The element will be grayed out to indicate its deactivated state. This is will not affect a container's contents, and is only useful for element types which respond to input.
+
+If you wish to deactivate an element and also prevent it from being rendered (effectively deactivating all of its child elements, as well) use the element's `enabled` variable.
 
 ### EmuCore::Activate()
 
