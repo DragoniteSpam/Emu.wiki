@@ -85,9 +85,9 @@ Deselect an index in the list.
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
-| type           | [EmuListEntryType](https://github.com/DragoniteSpam/Emu/wiki/EmuListEntryType)| The type of the entries in the list |
+| type           | [E_ListEntryType](https://github.com/DragoniteSpam/Emu/wiki/E_ListEntryType)| The type of the entries in the list |
 
-Set the type of entries in the list. The default type is `EmuListEntryType.STRINGS`.
+Set the type of entries in the list. The default type is `E_ListEntryType.STRINGS`.
 
 Note that attempting to render a list of structs or instances which do not have a `name` variable will throw an exception.
 
