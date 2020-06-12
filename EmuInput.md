@@ -16,9 +16,9 @@ A class for creating a text input field element.
 | value          | string         | The starting value of the text box |
 | help_text      | string         | Text that will be displayed if the text box is empty |
 | character_limit| real           | The maximum number of characters that you may type into the text box |
-| input_type     | [EmuInputTypes](https://github.com/DragoniteSpam/Emu/wiki/EmuInputTypes)| The type of input the text box will accept |
+| input_type     | [E_InputTypes](https://github.com/DragoniteSpam/Emu/wiki/E_InputTypes)| The type of input the text box will accept |
 
-Text input will be validated on each keystroke (for more information, see [EmuInputTypes](https://github.com/DragoniteSpam/Emu/wiki/EmuInputTypes)). Pressing the Enter key will clear the input value. If the input value is empty, the `help_text` string will be drawn instead, although it will not actually be part of the input string.
+Text input will be validated on each keystroke (for more information, see [E_InputTypes](https://github.com/DragoniteSpam/Emu/wiki/E_InputTypes)). Pressing the Enter key will clear the input value. If the input value is empty, the `help_text` string will be drawn instead, although it will not actually be part of the input string.
 
 Note that this is not a "true" text field and other common operations such as selecting, copying, pasting, and moving the insertion point are not currently supported.
 
@@ -85,7 +85,7 @@ Note that enabling this setting will prevent the Enter key from adding a line br
 ## Example
 
 ```gml
-var input = new EmuInput(32, 32, 256, 32, "Enter integer:", "15", "0 - 100", 3, EmuInputTypes.INT, function() {
+var input = new EmuInput(32, 32, 256, 32, "Enter integer:", "15", "0 - 100", 3, E_InputTypes.INT, function() {
     show_debug_message("The current input value: " + value);
 });
 input.SetRealNumberBounds(0, 100);
