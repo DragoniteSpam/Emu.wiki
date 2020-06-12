@@ -7,10 +7,7 @@ enum E_InputTypes {
     HEX         = 3,
 };
 ```
-A string will validate any text input.
-
-An integer will validate any whole number (positive or negative, including an exponent, e.g. `2.1e5` in place of `210000`).
-
-A real number will validate any number at all (positive or negative, including an exponent).
-
-A hexidecimal number will validate any number written in [base-16](https://en.wikipedia.org/wiki/Hexadecimal), which includes the numbers `0` through `9` as well as the letters `a` through `f` (case insensitive). Hexadecimal values may not have a fractional part.
+ - A `STRING` will validate any text input.
+ - An `INTEGER` will validate any whole number (positive or negative, including an exponent, e.g. `2.1e5` in place of `210000`).
+ - A `REAL` number will validate any number at all (positive or negative, including an exponent).
+ - A `HEX` number will validate any number written in [base-16](https://en.wikipedia.org/wiki/Hexadecimal), which includes the numbers `0` through `9` as well as the letters `a` through `f` (case insensitive). Hexadecimal values may not have a fractional part.
