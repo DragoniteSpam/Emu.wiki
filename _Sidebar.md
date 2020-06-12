@@ -1,5 +1,7 @@
 # Table of Contents
 
+[[Home]]
+
 ## API
 <details><summary>Classes</summary>
 
