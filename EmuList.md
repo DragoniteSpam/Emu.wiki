@@ -4,7 +4,7 @@ Lists need no introduction: they contain a series of elements, one or more of wh
 
 *Inheritance: [EmuCore](https://github.com/DragoniteSpam/Emu/wiki/EmuCore) / [EmuCallback](https://github.com/DragoniteSpam/Emu/wiki/EmuCallback)*
 
-    EmuList(x, y, w, h, text, text_vacant, element_height, content_slots, callback, list)
+    EmuList(x, y, w, h, text, text_vacant, element_height, content_slots, callback, [list])
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
