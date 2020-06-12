@@ -66,7 +66,7 @@ Define the lower and upper bounds for real-number input types (integers, real nu
 | :-             | :-             | :- |
 | multi_line     | boolean        | Whether or not the text box will recognize multiple lines |
 
-If asking the user for a particularly long input string, e.g. a character bio or an item or monster description, you may wish for the input box to be able to wrap and display more than one line. Additionally, enabling this will allow the Enter key to add a line break *unless the input box is [set to require the Enter key for submission](https://github.com/DragoniteSpam/Emu/wiki/EmuInput#emuinputsetrequireconfirm).*
+If asking the user for a particularly long input string, e.g. a character bio or an item or monster description, you may wish for the input box to be able to wrap and display more than one line. Additionally, enabling this will allow the Enter key to add a line break *unless the input box is [set to require the Enter key for submission](https://github.com/DragoniteSpam/Emu/wiki/EmuInput#emuinputsetrequireconfirmconfirm).*
 
 When this setting is enabled, a character counter will be drawn in the bottom-right corner of the box to indicate how many characters remain.
 
@@ -80,7 +80,7 @@ When this setting is enabled, a character counter will be drawn in the bottom-ri
 
 In some cases, you may only wish for the input value to be processed and the callback to be invoked when the Enter key is pressed rather than every time the text in the box changes. To indicate to the user that this setting is enabled, an icon will be drawn on the right side of the box.
 
-Note that enabling this setting will prevent the Enter key from adding a line break in [multi-line text boxes](https://github.com/DragoniteSpam/Emu/wiki/EmuInput#emuinputsetmultiline).
+Note that enabling this setting will prevent the Enter key from adding a line break in [multi-line text boxes](https://github.com/DragoniteSpam/Emu/wiki/EmuInput#emuinputsetmultilinemulti_line).
 
 ## Example
 
