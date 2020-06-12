@@ -6,8 +6,6 @@ enum E_ListEntryType {
     SCRIPTS     = 2,
 };
 ```
-A list of string entries will draw each string.
-
-A list of struct entries will draw the `name` variable of each struct (or GameMaker instance) in the list. Note that attempting to render a list of structs or instances which do not have a `name` variable will throw an exception.
-
-A list of script entries will evaluate the script and draw the returned value. The script receives the current index of the list as a parameter.
+ - A list of `STRING` entries will draw each string.
+ - A list of `STRUCT` entries will draw the `name` variable of each struct (or GameMaker instance) in the list. Note that attempting to render a list of structs or instances which do not have a `name` variable will throw an exception.
+ - A list of `SCRIPT` entries will evaluate the script and draw the returned value. The script receives the current index of the list as a parameter.
