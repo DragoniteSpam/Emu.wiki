@@ -38,4 +38,5 @@
 
 ### Other Information
 
-  - [[Emu Default Macros]]
+ - [[Code Naming Convention]]
+ - [[Emu Default Macros]]
