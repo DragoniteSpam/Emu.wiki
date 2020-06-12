@@ -25,7 +25,7 @@ A bitfield is a series of on / off switches, each of which affect a different bi
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
-| orientation    | [EmuBitfieldOrientations](https://github.com/DragoniteSpam/Emu/wiki/EmuBitfieldOrientations) | Whether you want the bitfield to be oriented horizontally or vertically |
+| orientation    | [E_BitfieldOrientations](https://github.com/DragoniteSpam/Emu/wiki/E_BitfieldOrientations) | Whether you want the bitfield to be oriented horizontally or vertically |
 
 Use this to set the orientation of the bitfield. Bitfields may be oriented horizontally (columns) or vertically (rows).
 
@@ -70,7 +70,7 @@ bitfield.AddOptions([
     new EmuBitfieldOption("all", 0xffffffff, emu_bitfield_option_all_callback, emu_bitfield_option_all_eval),
     new EmuBitfieldOption("none", 0, emu_bitfield_option_none_callback, emu_bitfield_option_none_eval),
 ]);
-bitfield.SetOrientation(EmuBitfieldOrientations.VERTICAL);
+bitfield.SetOrientation(E_BitfieldOrientations.VERTICAL);
 
 container.AddContent(bitfield);
 
