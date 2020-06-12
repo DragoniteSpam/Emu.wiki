@@ -1,6 +1,6 @@
 This is an enum representing the possible data types which may be entries in an [EmuList](https://github.com/DragoniteSpam/Emu/wiki/EmuList).
 ```gml
-enum E_ListEntryType {
+enum E_ListEntryTypes {
     STRINGS     = 0,
     STRUCTS     = 1,
     SCRIPTS     = 2,
