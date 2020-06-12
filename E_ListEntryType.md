@@ -1,4 +1,4 @@
-This is an enum representing the possible data types which may be entries in a list.
+This is an enum representing the possible data types which may be entries in an [EmuList](https://github.com/DragoniteSpam/Emu/wiki/EmuList).
 ```gml
 enum E_ListEntryType {
     STRINGS     = 0,
