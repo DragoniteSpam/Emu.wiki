@@ -27,3 +27,7 @@ var button = new EmuButton(32, u, 256, 32, "Show Dialog", function() {
 container.AddContent(button);
 ```
 This will create an EmuButton which spawns a pop-up dialog when clicked. The button will then be added to a previously-created container.
+
+## See Also
+
+ - [EmuButtonImage](https://github.com/DragoniteSpam/Emu/wiki/EmuButton), which has the same functionality but shows an image instead of text
