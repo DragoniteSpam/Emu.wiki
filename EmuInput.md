@@ -17,6 +17,7 @@ A class for creating a text input field element.
 | help_text      | string         | Text that will be displayed if the text box is empty |
 | character_limit| real           | The maximum number of characters that you may type into the text box |
 | input_type     | [E_InputTypes](https://github.com/DragoniteSpam/Emu/wiki/E_InputTypes)| The type of input the text box will accept |
+| callback       | function       | The callback that will be invoked when the value inside the input box is changed |
 
 Text input will be validated on each keystroke (for more information, see [E_InputTypes](https://github.com/DragoniteSpam/Emu/wiki/E_InputTypes)). Pressing the Enter key will clear the input value. If the input value is empty, the `help_text` string will be drawn instead, although it will not actually be part of the input string.
 
