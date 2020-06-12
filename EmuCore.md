@@ -37,6 +37,26 @@ You would normally position elements manually, but if you would like elements to
 
 Use this to remove sub-elements from the container. This may be a single element, or an array of elements. If you give it an array, all of the elements will be removed.
 
+### EmuCore::SetNext(element)
+
+*Returns: N/A*
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| element        | EmuCore        | The element that you would like to link as the "next" element |
+
+If a "next" element is defined, pressing the Tab key with the current element active will activate it. Passing a non-null value to this method will also set the next element's "previous" value.
+
+### EmuCore::SetPrevious(element)
+
+*Returns: N/A*
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| element        | EmuCore        | The element that you would like to link as the "previous" element |
+
+If a "next" element is defined, pressing the Shift and Tab keys with the current element active will activate it. Passing a non-null value to this method will also set the next element's "next" value.
+
 ### EmuCore::GetHeight()
 
 *Returns: real*
