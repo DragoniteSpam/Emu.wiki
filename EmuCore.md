@@ -109,3 +109,9 @@ This will draw the previously created container and all of its elements.
 ## Derived classes
 
 EmuCore is also the base class that all other Emu elements derive from.
+
+## Helpful Functions
+
+### emu_null()
+
+A placeholder function which does not perform any action and does not return a value. This is useful for callbacks which you do not actually need to do anything. You are also free to use it as a placeholder function elsewhere in your code.
