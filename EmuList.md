@@ -16,9 +16,6 @@ Lists need no introduction: they contain a series of elements, one or more of wh
 | text_vacant    | string         | The text shown if the list is empty |
 | content_slots  | real           | The number of entries that may be shown in the list before it scrolls |
 | callback       | function       | The function invoked when list entries are selected or deselected |
-| [list]         | ds_list        | (optional) The index of an existing ds_list containing data to populate the list with |
-
-Lists may optionally take an index of an existing ds_list to populate its entries. If you specify one, it will not be destroyed when the EmuList is and you may not add entries to it manually.
 
 ## Relevant Methods
 
@@ -35,6 +32,16 @@ Add entries to a list. If you provide a single entry, it will be added by itself
 Entries may be strings or instances (of a GameMaker object or a struct) which possess a `name` variable.
 
 This method is only usable if you have not specified an external list to be used.
+
+### EmuList::SetList(list)
+
+*Returns: N/A*
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| [list]         | ds_list        | The index of an existing ds_list containing data to populate the list with |
+
+Lists may optionally take an index of an existing ds_list to populate its entries. If you specify one, it will not be destroyed when the EmuList is and you may not add entries to it manually.
 
 ### EmuList::Clear()
 
