@@ -25,20 +25,18 @@
 - [[EmuTabGroup]]
 - [[EmuText]]
 
-### Dialogs
-
-- [[EmuDialog]]
-- [[EmuOverlay]]
-
 ### Enums
 
  - [[E_BitfieldOrientations]]
  - [[E_InputTypes]]
  - [[E_ListEntryTypes]]
 
-### Exceptions
+### Others
 
+- [[EmuActiveElement]]
+- [[EmuDialog]]
 - [[EmuException]]
+- [[EmuOverlay]]
 
 </details>
 
