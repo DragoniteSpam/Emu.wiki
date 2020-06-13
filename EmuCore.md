@@ -25,7 +25,7 @@ Note that all container contents will be drawn **relative to their containers.**
 
 Use this to add sub-elements to the container. This may be a single element, or an array of elements. If you give it an array, all of the elements will be added.
 
-You would normally position elements manually, but if you would like elements to automatically be placed below the previous element you may specify `emu_auto` as the `y` coordinate in an element's constructor. The spacing between elements is determined by the EmuCore variable `element_spacing_y`.
+You would normally position elements manually, but if you would like elements to automatically be placed below the previous element you may specify `EMU_AUTO` as the `y` coordinate in an element's constructor. The spacing between elements is determined by the EmuCore variable `element_spacing_y`.
 
 ### EmuCore::RemoveContent(elements)
 
