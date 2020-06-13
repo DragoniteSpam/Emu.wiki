@@ -2,6 +2,8 @@ A Dialog is a special UI element which does not need to be added to any containe
 
 Dialogs are containers, and you may add elements to them the same way you would with an [EmuCore](https://github.com/DragoniteSpam/Emu/wiki/EmuCore) or an [EmuTab](https://github.com/DragoniteSpam/Emu/wiki/EmuTab).
 
+Unlike other containers, Dialogs do not need to be (and should not) be added to a container manually. Instead, calling EmuOverlay.Render() will render all existing dialogs at once (if any exist). In most cases, this should be included at the end of the Draw / Draw GUI event so that dialogs will be rendered on top of everything else.
+
 ## Constructor 
 
 *Inheritance: [EmuCore](https://github.com/DragoniteSpam/Emu/wiki/EmuCore) / [EmuCallback](https://github.com/DragoniteSpam/Emu/wiki/EmuCallback)*
