@@ -63,11 +63,16 @@ If a "next" element is defined, pressing the Shift and Tab keys with the current
 
 Use this to retrieve the height of the container.
 
-### EmuCore::Render(base_x, base_y)
+### EmuCore::Render([base_x], [base_y])
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| base_x         | real           | (optional) The position on the `x` axis that the container and its contents will be drawn |
+| base_y         | real           | (optional) The position on the `y` axis that the container and its contents will be drawn |
 
 *Returns: N/A*
 
-Use this to draw the container and all of its contents. All contents will be drawn relative to their container.
+Use this to draw the container and all of its contents. All contents will be drawn relative to their container. If no coordinates are specified, they will default to `0`.
 
 ### EmuCore::Destroy()
 
