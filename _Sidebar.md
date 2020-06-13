@@ -8,7 +8,6 @@
 ### Main Classes
 - [[EmuCore]]
 - [[EmuCallback]]
-- [[EmuDialog]]
 
 ### Element Classes
 - [[EmuBitfield]]
@@ -25,6 +24,11 @@
 - [[EmuTab]]
 - [[EmuTabGroup]]
 - [[EmuText]]
+
+### Dialogs
+
+- [[EmuDialog]]
+- [[EmuOverlay]]
 
 ### Enums
 
