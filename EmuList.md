@@ -13,7 +13,6 @@ Lists need no introduction: they contain a series of elements, one or more of wh
 | w              | real           | The width of the list |
 | h              | real           | The height of the list |
 | text           | string         | The title of the list |
-| text_vacant    | string         | The text shown if the list is empty |
 | content_slots  | real           | The number of entries that may be shown in the list before it scrolls |
 | callback       | function       | The function invoked when list entries are selected or deselected |
 
@@ -39,9 +38,19 @@ This method is only usable if you have not specified an external list to be used
 
 | Parameter      | Type           | Description |
 | :-             | :-             | :- |
-| [list]         | ds_list        | The index of an existing ds_list containing data to populate the list with |
+| list           | ds_list        | The index of an existing ds_list containing data to populate the list with |
 
 Lists may optionally take an index of an existing ds_list to populate its entries. If you specify one, it will not be destroyed when the EmuList is and you may not add entries to it manually.
+
+### EmuList::SetVacantText(text)
+
+*Returns: N/A*
+
+| Parameter      | Type           | Description |
+| :-             | :-             | :- |
+| text           | string         | The text shown if the list is empty |
+
+You may use this method to set text to be drawn in place of an empty list.
 
 ### EmuList::Clear()
 
