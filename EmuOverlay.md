@@ -1,4 +1,4 @@
-**EmuOverlay** is a special EmuContainer whose purpose is to take care of elements which do not need to be constrained to a container. For most purposes, this means [[EmuDialogs]].
+**EmuOverlay** is a special EmuContainer whose purpose is to take care of elements which do not need to be constrained to a container. For most purposes, this means [[EmuDialogs|EmuDialog]].
 
 The creation of and addition of contents to the EmuOverlay container is handled automatically, and not something you need to worry about as a user.
 
