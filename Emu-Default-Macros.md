@@ -20,27 +20,27 @@ The color of elements which have the mouse cursor hovering over them. The defaul
 
 ### EMU_COLOR_INPUT_REJECT
 
-The color of text for number values which does not successfully validate in an [EmuInput(https://github.com/DragoniteSpam/Emu/wiki/EmuInput) box. The default value is `0x0000ff`, or red.
+The color of text for number values which does not successfully validate in an [[EmuInput]] box. The default value is `0x0000ff`, or red.
 
 ### EMU_COLOR_INPUT_WARN
 
-The color of text for number values which is successfully validated by an [EmuInput](https://github.com/DragoniteSpam/Emu/wiki/EmuInput) box, but is outside the allowed range. The default value is `0x3399ff`, or orange.
+The color of text for number values which is successfully validated by an [[EmuInput]] box, but is outside the allowed range. The default value is `0x3399ff`, or orange.
 
 ### EMU_COLOR_PROGRESS_BAR
 
-The color of [EmuProgressBar](https://github.com/DragoniteSpam/Emu/wiki/EmuProgressBar) fill. The default value is `0xff9900`, or a medium blue.
+The color of [[EmuProgressBar]] fill. The default value is `0xff9900`, or a medium blue.
 
 ### EMU_COLOR_RADIO_ACTIVE
 
-The color of active [EmuRadioArray](https://github.com/DragoniteSpam/Emu/wiki/EmuRadioArray) options and [EmuCheckbox](https://github.com/DragoniteSpam/Emu/wiki/EmuCheckbox) check marks. The default value is `0x009900`, or green.
+The color of active [[EmuRadioArray]] options and [[EmuCheckbox]] check marks. The default value is `0x009900`, or green.
 
 ### EMU_COLOR_SELECTED
 
-The color of selected entries in [EmuLists](https://github.com/DragoniteSpam/Emu/wiki/EmuList), active [EmuBitfieldOptions](https://github.com/DragoniteSpam/Emu/wiki/EmuBitfieldOption) and the ring indicating characters remaining in [EmuInput](https://github.com/DragoniteSpam/Emu/wiki/EmuInput) boxes. The default value is `0xffb8ac`, or a light blue.
+The color of selected entries in [[EmuList]]s, active [[EmuBitfieldOption]]s and the ring indicating characters remaining in [[EmuInput]] boxes. The default value is `0xffb8ac`, or a light blue.
 
 ### EMU_COLOR_WINDOWSKIN
 
-The color of the title bar in [EmuDialog](https://github.com/DragoniteSpam/Emu/wiki/EmuDialog) boxes. The default value is `0x339900`, or green. This one in particular you may wish to set to a global variable to let the user choose for themselves.
+The color of the title bar in [[EmuDialog]] boxes. The default value is `0x339900`, or green. This one in particular you may wish to set to a global variable to let the user choose for themselves.
 
 ## Active Dialog Shade
 
@@ -56,7 +56,7 @@ The color of the tint behind active dialog windows. The default value is `0x0000
 
 ### #macro EMU_FONT_DEFAULT
 
-The font used by Emu. For software interfaces, it is advisable to use a reasonably large sans-serif font for optimal clarity. The default Emu font (`fnt_emu_default`), for example, is 16-point Calibri Regular. The use of Arial is an international crime carrying a minimum prison sentence of 60,000 years.
+The font used by Emu. For software interfaces, it is advisable to use a reasonably large sans-serif font for optimal clarity. The default Emu font (`fnt_emu_default`), for example, is 16-point Calibri Regular. The use of Arial is an international crime carrying a minimum prison sentence of 60,000 light years, followed by death.
 
 ## Clicking
 
@@ -66,4 +66,4 @@ The maximum duration between two clicks in which a double-click may be detected,
 
 ### EMU_TIME_HOLD_THRESHOLD
 
-The minimum amount of time a mouse button must be held down for it to count as a continuous action. Currently only used by the scroll buttons in [EmuLists](https://github.com/DragoniteSpam/Emu/wiki/EmuList).
+The minimum amount of time a mouse button must be held down for it to count as a continuous action. Currently only used by the scroll buttons in [[EmuLists]].
