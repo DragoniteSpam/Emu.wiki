@@ -1,5 +1,9 @@
 This class represents a progress bar, anchored on the left. Progress bars may also optionally respond to mouse input, which would let them serve as a slider instead.
 
+<img src="screenshots/slider.png" title="A render surface displaying a 3D scene"/>
+
+*A progress bar with an [[EmuText]] element above it. It is generally good practice to label progress bars.*
+
 ## Constructor 
 
 *Inheritance: [EmuCore](https://github.com/DragoniteSpam/Emu/wiki/EmuCore) / [EmuCallback](https://github.com/DragoniteSpam/Emu/wiki/EmuCallback)*
