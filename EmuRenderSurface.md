@@ -1,5 +1,7 @@
 Render surfaces are specialized Emu UI elements which can be used to draw any kind of visual content in a self-contained space in the UI. This may be used to quickly create custom UI elements, or serve as a "window" into the game through the UI.
 
+<img src="screenshots/render_surface.png" title="A render surface displaying a 3D scene" width="640"/>
+
 ## Constructor 
 
 *Inheritance: [EmuCore](https://github.com/DragoniteSpam/Emu/wiki/EmuCore)*
