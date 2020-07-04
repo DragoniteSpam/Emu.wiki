@@ -1,5 +1,9 @@
 A class for creating a text input field element.
 
+<img src="screenshots/input.png" title="If anybody has that nickname attributed to you in real life, I'm sorry."/>
+
+*Two input fields which the user may type a player name into.*
+
 ## Constructor 
 
 *Inheritance: [EmuCore](https://github.com/DragoniteSpam/Emu/wiki/EmuCore) / [EmuCallback](https://github.com/DragoniteSpam/Emu/wiki/EmuCallback)*
