@@ -1,5 +1,9 @@
 Lists need no introduction: they contain a series of elements, one or more of which may be selected. They are similar to [EmuRadioArrays](https://github.com/DragoniteSpam/Emu/wiki/EmuRadioArray) or [EmuBitfields](https://github.com/DragoniteSpam/Emu/wiki/EmuBitfield), depending on the use case, with the exception that they will automatically show a scroll bar if they become too long, making them good for collections of options that are large or have the potential to become large.
 
+<img src="screenshots/list.png" title="Wyoming doesn't exist and you can't convince me otherwise. Have you ever even met anyone from Wyoming?"/>
+
+*A list enumerating several ficticious locations.*
+
 ## Constructor 
 
 *Inheritance: [EmuCore](https://github.com/DragoniteSpam/Emu/wiki/EmuCore) / [EmuCallback](https://github.com/DragoniteSpam/Emu/wiki/EmuCallback)*
