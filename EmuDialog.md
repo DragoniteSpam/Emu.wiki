@@ -4,7 +4,7 @@ Dialogs are containers, and you may add elements to them the same way you would 
 
 Unlike other containers, Dialogs do not need to be (and should not) be added to a container manually. Instead, calling EmuOverlay.Render() will render all existing dialogs at once (if any exist). In most cases, this should be included at the end of the Draw / Draw GUI event so that dialogs will be rendered on top of everything else.
 
-<img src="screenshots/dialog.png" title="Wyoming doesn't exist and you can't convince me otherwise. Have you ever even met anyone from Wyoming?" width="480"/>
+<img src="screenshots/dialog.png" title="Scribble, scribble on everything." width="480"/>
 
 *A dialog box showing the credits for Emu UI. You may include any elements in a dialog box, including tabs, render surfaces or other [[EmuCore]] containers.*
 

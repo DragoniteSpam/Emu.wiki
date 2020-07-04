@@ -1,5 +1,9 @@
 A radio array is a collection of options, of which only one may be selected at any given time. They are useful for settings which much exist in one of a finite number of discrete states.
 
+<img src="screenshots/radio_buttons.png" title="Please don't meme this."/>
+
+*A horizontal radio array.*
+
 ## Constructor 
 
 *Inheritance: [EmuCore](https://github.com/DragoniteSpam/Emu/wiki/EmuCore) / [EmuCallback](https://github.com/DragoniteSpam/Emu/wiki/EmuCallback)*
