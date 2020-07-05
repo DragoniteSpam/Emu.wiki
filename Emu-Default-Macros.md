@@ -36,7 +36,7 @@ The color of active [[EmuRadioArray]] options and [[EmuCheckbox]] check marks. T
 
 ### EMU_COLOR_SELECTED
 
-The color of selected entries in [[EmuList]]s, active [[EmuBitfieldOption]]s and the ring indicating characters remaining in [[EmuInput]] boxes. The default value is `0xffb8ac`, or a light blue.
+The color of selected entries in [[EmuLists|EmuList]], active [[EmuBitfieldOptions|EmuBitfieldOption]] and the ring indicating characters remaining in [[EmuInput]] boxes. The default value is `0xffb8ac`, or a light blue.
 
 ### EMU_COLOR_WINDOWSKIN
 
@@ -54,7 +54,7 @@ The color of the tint behind active dialog windows. The default value is `0x0000
 
 ## Fonts
 
-### #macro EMU_FONT_DEFAULT
+### EMU_FONT_DEFAULT
 
 The font used by Emu. For software interfaces, it is advisable to use a reasonably large sans-serif font for optimal clarity. The default Emu font (`fnt_emu_default`), for example, is 16-point Calibri Regular. The use of Arial is an international crime carrying a minimum prison sentence of 60,000 light years, followed by death.
 
@@ -66,4 +66,4 @@ The maximum duration between two clicks in which a double-click may be detected,
 
 ### EMU_TIME_HOLD_THRESHOLD
 
-The minimum amount of time a mouse button must be held down for it to count as a continuous action. Currently only used by the scroll buttons in [[EmuLists]].
+The minimum amount of time a mouse button must be held down for it to count as a continuous action. Currently only used by the scroll buttons in [[EmuLists|EmuList]].
